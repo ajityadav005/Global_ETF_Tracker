@@ -1,59 +1,59 @@
 Ticker,Name,1W,1M,3M,6M,9M,12M
-USO,United States Oil Fund,6.2,-8.31,1.9,2.11,57.09,102.41
-XLE,Energy Select Sector SPDR,5.61,-5.07,-1.35,10.17,15.87,43.8
-DBC,Invesco DB Commodity Index Tracking Fund,3.5,-7.44,-5.9,-0.81,14.94,34.33
-IBB,iShares Nasdaq Biotechnology ETF,3.16,5.91,5.91,35.21,31.03,33.38
-DJP,iPath Bloomberg Commodity Index Total Return ETN,3.71,-5.33,-9.3,-3.93,7.64,24.11
-XLV,Health Care Select Sector SPDR,-0.25,-0.19,6.94,25.9,18.77,20.63
-XLP,Consumer Staples Select Sector SPDR,-0.24,0.91,7.87,13.07,7.18,18.77
-SLX,VanEck Steel ETF,5.5,-6.37,-14.62,-16.14,-1.73,17.93
-XLB,Materials Select Sector SPDR,2.68,-4.02,-2.26,0.61,0.49,17.62
-IYT,iShares Transportation Average ETF,4.42,1.16,1.1,0.99,3.79,16.5
-EWJ,iShares MSCI Japan ETF,5.38,-1.66,-4.93,-2.28,3.62,15.39
-AMLP,Alerian MLP ETF,4.12,-1.71,-7.08,0.44,2.33,15.13
-XLK,Technology Select Sector SPDR,4.27,-5.98,-10.68,-16.33,17.56,14.99
-EWA,iShares MSCI Australia ETF,5.12,-2.53,-4.48,-0.17,-0.89,14.99
-XLI,Industrial Select Sector SPDR,5.81,0.76,-0.77,-1.25,-2.05,14.2
-VEA,Vanguard FTSE Developed Markets ETF,3.91,-2.18,-5.96,-4.25,2.02,14.11
-IWM,iShares Russell 2000 ETF,3.64,-0.81,-5.58,-3.27,6.49,13.87
-EFA,iShares MSCI EAFE ETF,2.96,-1.83,-4.91,-0.68,2.01,11.16
-XLRE,Real Estate Select Sector SPDR,0.83,0.41,1.05,2.45,2.55,10.41
-ACWI,iShares MSCI ACWI ETF,3.3,-1.81,-4.45,-2.92,6.22,10.32
-VTI,Vanguard Total Stock Market ETF,3.02,-1.48,-3.03,-1.39,8.71,10.17
-XLF,Financial Select Sector SPDR,2.11,-0.46,-0.28,13.42,12.61,10.04
-SPY,SPDR S&P 500 ETF,2.8,-1.76,-3.19,-1.54,8.69,9.79
-VNQ,Vanguard Real Estate ETF,0.71,0.41,0.52,2.88,2.75,9.71
-RWO,SPDR Dow Jones Global Real Estate ETF,0.72,0.72,-0.74,2.18,0.64,9.57
-QQQ,Invesco QQQ Trust,4.35,-2.23,-6.02,-10.33,9.4,8.4
-EWH,iShares MSCI Hong Kong ETF,1.1,0.2,-1.2,0.66,-1.5,6.46
-GAL,SPDR SSGA Global Allocation ETF,1.81,-1.73,-4.03,-3.07,1.88,6.44
-DBB,Invesco DB Base Metals Fund,3.25,-9.39,-11.3,-13.33,-6.33,6.01
-EZU,iShares MSCI Eurozone ETF,1.49,-1.93,-7.78,-4.3,0.41,5.83
-DBA,Invesco DB Agriculture Fund,1.43,-0.54,-8.93,-0.76,2.05,5.04
-XLU,Utilities Select Sector SPDR,2.66,2.03,5.19,3.34,-3.78,3.55
-VWO,Vanguard FTSE Emerging Markets ETF,3.79,-1.48,-9.53,-8.76,-0.96,3.46
-XLY,Consumer Discretionary Select SPDR,3.09,2.71,5.89,4.4,4.92,3.43
-FXA,CurrencyShares Australian Dollar Trust,-0.2,-5.21,-7.19,-6.34,-5.43,2.56
-EWZ,iShares MSCI Brazil Capped ETF,10.43,0.61,-15.06,-5.71,-12.88,1.22
-FXB,CurrencyShares British Pound Sterling Trust,-1.01,-3.07,-3.25,-2.26,-1.52,0.31
-HYG,iShares iBoxx $ High Yield Corporate Bond ETF,-0.14,-0.73,-2.59,-1.83,-1.22,0.14
-FXC,CurrencyShares Canadian Dollar Trust,0.29,-1.72,-2.91,-2.32,-4.04,-1.55
-EMB,iShares J.P. Morgan USD EM Bond ETF,-0.51,-2.02,-3.6,-4.12,-3.81,-1.74
-TIP,iShares TIPS Bond ETF,-1.15,-2.03,-2.31,-3.27,-2.96,-1.99
-EZA,iShares MSCI South Africa ETF,4.54,-3.03,-12.81,-6.98,-16.12,-2.49
-INDA,iShares MSCI India ETF,-0.09,8.76,5.45,11.26,4.82,-3.01
-LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,-0.85,-0.77,-1.52,-3.33,-4.25,-3.08
-FXY,CurrencyShares Japanese Yen Trust,-1.11,-1.96,-1.42,-0.75,-2.7,-3.87
-GDX,VanEck Gold Miners ETF,10.45,-0.4,-19.26,-7.26,-25.55,-4.13
-IFGL,iShares International Developed Real Estate ETF,1.54,-0.38,-4.5,-4.02,-11.59,-4.24
-XHB,SPDR S&P Homebuilders ETF,1.17,-2.02,1.85,-0.67,-7.05,-4.58
-VNQI,Vanguard Global ex-U.S. Real Estate ETF,1.63,0.19,-3.65,-3.56,-11.14,-4.69
-FXF,CurrencyShares Swiss Franc Trust,-1.67,-3.78,-4.47,-7.04,-8.67,-5.79
-FXE,CurrencyShares Euro Trust,-1.2,-3.11,-6.25,-6.09,-6.31,-5.85
-TLT,iShares 20+ Year Treasury Bond ETF,-1.91,-2.2,-1.66,-4.44,-7.49,-6.06
-NZDUSD,NZD/USD spot rate,-0.91,-3.41,-7.78,-6.48,-7.94,-6.7
-GLD,SPDR Gold Trust,2.47,-7.79,-17.2,-18.24,-29.32,-14.43
-FXI,iShares China Large-Cap ETF,0.54,-4.85,-11.09,-10.42,-12.08,-18.81
-SLV,iShares Silver Trust,8.17,-12.55,-32.54,-39.81,-47.11,-24.12
-URA,Global X Uranium ETF,11.05,-6.92,-30.84,-39.17,-41.92,-27.35
-UNG,United States Natural Gas Fund,-4.54,9.46,-8.36,-15.88,-16.38,-35.23
+USO,United States Oil Fund,0.21,-11.37,-1.34,2.52,45.55,99.69
+XLE,Energy Select Sector SPDR,3.15,-5.79,-2.21,8.34,13.43,43.36
+DBC,Invesco DB Commodity Index Tracking Fund,2.36,-7.64,-6.26,0.27,12.97,34.53
+IBB,iShares Nasdaq Biotechnology ETF,3.93,5.28,6.1,32.35,34.61,34.32
+DJP,iPath Bloomberg Commodity Index Total Return ETN,1.82,-5.13,-9.66,-3.28,5.72,24.14
+XLB,Materials Select Sector SPDR,1.93,-0.74,-0.34,1.97,4.01,20.27
+XLV,Health Care Select Sector SPDR,-0.63,-0.82,5.75,21.01,20.06,20.22
+XLP,Consumer Staples Select Sector SPDR,-0.65,3.09,8.26,13.29,9.43,19.61
+SLX,VanEck Steel ETF,4.83,-4.44,-14.49,-15.18,1.73,18.45
+EWJ,iShares MSCI Japan ETF,5.3,-0.78,-6.16,-1.87,7.54,16.19
+XLK,Technology Select Sector SPDR,7.25,-5.34,-10.05,-13.3,19.63,16.11
+IYT,iShares Transportation Average ETF,3.23,2.09,1.2,0.43,7.72,16.1
+AMLP,Alerian MLP ETF,2.15,-3.11,-8.04,-2.48,0.53,14.44
+VEA,Vanguard FTSE Developed Markets ETF,4.23,-1.33,-6.56,-3.98,5.03,14.33
+XLI,Industrial Select Sector SPDR,5.74,0.57,-1.03,-1.69,0.94,14.08
+EWA,iShares MSCI Australia ETF,4.79,-1.38,-5.56,0.15,1.65,14.08
+IWM,iShares Russell 2000 ETF,2.92,-1.1,-6.02,-4.77,8.5,14.01
+EFA,iShares MSCI EAFE ETF,2.85,-1.04,-5.73,-1.26,4.5,11.01
+XLRE,Real Estate Select Sector SPDR,0.07,0.5,0.02,0.56,3.71,10.85
+VNQ,Vanguard Real Estate ETF,0.06,0.75,-0.11,1.35,4.08,10.42
+ACWI,iShares MSCI ACWI ETF,3.61,-1.62,-5.3,-3.01,7.69,10.31
+VTI,Vanguard Total Stock Market ETF,3.3,-1.71,-3.97,-1.75,9.52,10.14
+RWO,SPDR Dow Jones Global Real Estate ETF,-0.25,0.58,-1.27,1.29,1.99,9.95
+SPY,SPDR S&P 500 ETF,3.15,-2.0,-4.15,-1.86,9.35,9.64
+XLF,Financial Select Sector SPDR,0.16,-1.03,-3.0,9.21,11.83,8.8
+QQQ,Invesco QQQ Trust,6.03,-1.91,-6.24,-9.05,10.76,8.57
+DBB,Invesco DB Base Metals Fund,3.13,-7.51,-11.71,-13.16,-4.73,6.85
+EWH,iShares MSCI Hong Kong ETF,1.76,0.45,-1.91,1.71,-1.06,6.58
+GAL,SPDR SSGA Global Allocation ETF,1.67,-1.37,-4.53,-3.09,2.91,6.41
+EZU,iShares MSCI Eurozone ETF,2.05,-1.57,-8.12,-5.17,2.76,5.41
+XLU,Utilities Select Sector SPDR,2.38,2.83,4.53,3.02,-2.81,4.51
+DBA,Invesco DB Agriculture Fund,0.99,0.3,-8.56,-0.34,0.72,4.35
+VWO,Vanguard FTSE Emerging Markets ETF,4.38,-0.45,-9.5,-8.37,0.75,4.1
+XLY,Consumer Discretionary Select SPDR,2.79,2.93,3.93,3.43,4.26,3.0
+FXA,CurrencyShares Australian Dollar Trust,-0.15,-4.72,-7.73,-6.53,-4.67,2.04
+FXB,CurrencyShares British Pound Sterling Trust,-1.2,-3.21,-3.75,-2.49,-1.52,0.1
+GDX,VanEck Gold Miners ETF,9.76,4.51,-20.09,-6.13,-20.35,0.1
+HYG,iShares iBoxx $ High Yield Corporate Bond ETF,-0.25,-0.84,-2.7,-2.01,-0.82,-0.04
+EZA,iShares MSCI South Africa ETF,3.78,-2.73,-14.7,-7.52,-12.35,-0.71
+FXC,CurrencyShares Canadian Dollar Trust,-0.38,-1.81,-3.34,-2.48,-4.17,-1.95
+TIP,iShares TIPS Bond ETF,-1.83,-2.07,-2.75,-3.59,-3.24,-2.33
+EMB,iShares J.P. Morgan USD EM Bond ETF,-1.11,-1.97,-4.12,-4.54,-3.54,-2.37
+INDA,iShares MSCI India ETF,-1.28,7.84,5.21,9.37,4.27,-2.52
+LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,-1.27,-0.72,-1.6,-3.47,-3.81,-3.08
+FXY,CurrencyShares Japanese Yen Trust,-1.01,-1.25,-3.23,-0.66,-2.28,-3.47
+EWZ,iShares MSCI Brazil Capped ETF,3.98,-1.17,-17.76,-8.97,-12.93,-3.71
+XHB,SPDR S&P Homebuilders ETF,-0.61,1.04,1.32,-0.91,-3.95,-3.76
+IFGL,iShares International Developed Real Estate ETF,-0.62,-0.71,-5.59,-4.73,-10.7,-4.74
+VNQI,Vanguard Global ex-U.S. Real Estate ETF,0.23,0.21,-4.78,-4.08,-9.9,-4.88
+TLT,iShares 20+ Year Treasury Bond ETF,-2.88,-1.53,-1.88,-4.72,-7.18,-6.17
+FXE,CurrencyShares Euro Trust,-1.61,-3.38,-6.85,-6.53,-6.29,-6.28
+FXF,CurrencyShares Swiss Franc Trust,-2.58,-3.8,-5.44,-7.65,-8.76,-6.34
+NZDUSD,NZD/USD spot rate,-1.66,-3.55,-8.3,-7.11,-7.83,-7.14
+GLD,SPDR Gold Trust,4.69,-4.58,-16.43,-16.64,-26.45,-11.47
+FXI,iShares China Large-Cap ETF,-0.22,-5.91,-11.63,-11.29,-11.57,-19.46
+SLV,iShares Silver Trust,11.94,-7.38,-31.41,-38.0,-44.08,-21.83
+URA,Global X Uranium ETF,12.92,-5.33,-31.53,-37.77,-37.5,-27.57
+UNG,United States Natural Gas Fund,0.1,12.92,-1.72,-14.93,-14.44,-31.08
