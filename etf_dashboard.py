@@ -53,6 +53,7 @@ NOTES ON TICKERS
   merged in separately.
 """
 
+import os
 import sys
 from datetime import datetime, timedelta
 
@@ -129,6 +130,25 @@ TICKERS = {
 
 LOOKBACK_DAYS = 400  # a bit over a year, so a 1Y return is always computable
 
+# Status as on 31 Aug 2026 comes from this CSV (columns: Ticker, Status).
+# Tickers in the CSV may carry a "-US" suffix; it is stripped before matching.
+# Any ETF not in the CSV gets "Neutral".
+STATUS_FILE = "status_31aug2026.csv"
+BASE_DATE = "2026-08-31"          # performance is measured from this date's close
+STATUS_COL = "Status (31 Aug 2026)"
+SINCE_COL = "Since 31 Aug 2026"
+
+
+def load_status() -> dict:
+    """Read the 31 Aug 2026 status file into {ticker: status}."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), STATUS_FILE)
+    if not os.path.exists(path):
+        print(f"Warning: {STATUS_FILE} not found - every ETF will show 'Neutral'.")
+        return {}
+    df = pd.read_csv(path)
+    tickers = df["Ticker"].astype(str).str.strip().str.replace(r"-US$", "", regex=True)
+    return dict(zip(tickers, df["Status"].astype(str).str.strip()))
+
 
 def fetch_prices() -> pd.DataFrame:
     """Download daily close prices for every ticker in TICKERS."""
@@ -150,18 +170,32 @@ def compute_returns(prices: pd.DataFrame) -> pd.DataFrame:
     """Build a table of 1W / 1M / 3M / 6M / 9M / 12M % returns per ticker."""
     periods = {"1W": 5, "1M": 21, "3M": 63, "6M": 126, "9M": 189, "12M": 252}  # approx trading days
     rows = []
+    status_map = load_status()
+    base_ts = pd.Timestamp(BASE_DATE)
 
     for ticker in prices.columns:
         series = prices[ticker].dropna()
         if series.empty:
             continue
-        row = {"Ticker": ticker.replace("=X", ""), "Name": TICKERS.get(ticker, "")}
+        clean = ticker.replace("=X", "")
+        row = {
+            "Ticker": clean,
+            "Name": TICKERS.get(ticker, ""),
+            STATUS_COL: status_map.get(clean, "Neutral"),
+        }
 
         for label, days in periods.items():
             if len(series) > days:
                 row[label] = round((series.iloc[-1] / series.iloc[-days - 1] - 1) * 100, 2)
             else:
                 row[label] = None
+
+        # Performance since 31 Aug 2026: last close on or before that date -> latest close
+        base = series[series.index <= base_ts]
+        if not base.empty and series.index[-1] > base.index[-1]:
+            row[SINCE_COL] = round((series.iloc[-1] / base.iloc[-1] - 1) * 100, 2)
+        else:
+            row[SINCE_COL] = None
 
         rows.append(row)
 
