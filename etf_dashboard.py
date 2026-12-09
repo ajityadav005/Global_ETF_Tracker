@@ -9,7 +9,7 @@ browser.
 
 REQUIREMENTS
 ------------
-    pip install yfinance pandas plotly
+    pip install yfinance pandas
 
 USAGE
 -----
@@ -58,7 +58,6 @@ import sys
 from datetime import datetime, timedelta
 
 import pandas as pd
-import plotly.graph_objects as go
 import yfinance as yf
 
 # ---------------------------------------------------------------------------
@@ -204,29 +203,7 @@ def compute_returns(prices: pd.DataFrame) -> pd.DataFrame:
 
 
 def build_dashboard(prices: pd.DataFrame, returns: pd.DataFrame, out_path: str = "dashboard.html"):
-    """Write a self-contained HTML dashboard: normalized chart + returns table."""
-
-    # --- Normalized price chart (rebase every series to 100 at first common date) ---
-    normed = prices.dropna(how="all") / prices.bfill().iloc[0] * 100
-
-    fig = go.Figure()
-    for ticker in normed.columns:
-        series = normed[ticker].dropna()
-        if series.empty:
-            continue
-        label = ticker.replace("=X", "")
-        fig.add_trace(go.Scatter(x=series.index, y=series.values, mode="lines", name=label))
-
-    fig.update_layout(
-        title="Normalized Performance (rebased to 100)",
-        xaxis_title="Date",
-        yaxis_title="Index (start = 100)",
-        legend=dict(orientation="h", yanchor="bottom", y=-0.4),
-        height=700,
-        template="plotly_white",
-    )
-
-    chart_html = fig.to_html(full_html=False, include_plotlyjs="cdn")
+    """Write a self-contained HTML dashboard with the returns table."""
 
     # --- Returns table (plain HTML, sortable via simple JS) ---
     table_html = returns.to_html(
@@ -257,7 +234,6 @@ def build_dashboard(prices: pd.DataFrame, returns: pd.DataFrame, out_path: str =
 <body>
   <h1>Global ETF Performance Dashboard</h1>
   <div class="meta">Generated {generated_at} — data via Yahoo Finance (yfinance)</div>
-  {chart_html}
   <h2>Returns table (%)</h2>
   <div class="hint">Click a column header to sort (click again to reverse).</div>
   {table_html}
