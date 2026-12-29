@@ -1,59 +1,58 @@
 Ticker,Name,Status (31 Aug 2026),1W,1M,3M,6M,9M,12M,Since 31 Aug 2026
-USO,United States Oil Fund,Slightly Overvalued,0.0,0.44,-8.3,28.95,16.0,93.49,1.74
-XLE,Energy Select Sector SPDR,Neutral,6.48,3.38,0.73,16.76,2.92,43.22,-1.71
-IBB,iShares Nasdaq Biotechnology ETF,Overvalued,0.11,1.22,5.91,18.59,34.47,29.22,6.28
-DBC,Invesco DB Commodity Index Tracking Fund,Neutral,-3.05,-2.51,-13.24,6.51,-0.49,25.0,-9.58
-XLV,Health Care Select Sector SPDR,Neutral,2.48,-1.36,6.74,14.08,26.06,19.02,7.25
-DJP,iPath Bloomberg Commodity Index Total Return ETN,Slightly Overvalued,-0.42,0.11,-13.68,4.38,-2.04,18.92,-11.28
-XLP,Consumer Staples Select Sector SPDR,Neutral,2.15,-2.15,9.56,6.84,12.31,18.23,6.5
-AMLP,Alerian MLP ETF,Neutral,3.45,5.21,-1.26,3.76,1.12,17.62,-5.77
-XLRE,Real Estate Select Sector SPDR,Neutral,3.17,4.95,9.74,1.67,15.16,16.25,4.27
-XLK,Technology Select Sector SPDR,Slightly Overvalued,1.41,6.83,-14.5,-7.23,26.95,15.4,-9.91
-VNQ,Vanguard Real Estate ETF,Neutral,3.07,4.3,8.65,1.06,14.68,15.3,3.4
-RWO,SPDR Dow Jones Global Real Estate ETF,Neutral,2.96,4.05,6.28,0.2,12.23,13.84,2.15
-SLX,VanEck Steel ETF,Neutral,5.17,7.2,-8.73,-3.52,7.97,12.36,-11.44
-EWJ,iShares MSCI Japan ETF,Slightly Overvalued,1.7,4.15,-7.86,-2.76,9.69,11.81,-5.89
-XLB,Materials Select Sector SPDR,Neutral,3.45,-0.06,0.68,-2.38,2.99,11.0,-4.4
-QQQ,Invesco QQQ Trust,Neutral,2.19,6.88,-8.39,-3.37,19.12,10.0,-4.75
-XLI,Industrial Select Sector SPDR,Neutral,4.02,5.33,-0.12,-5.81,6.09,9.29,-2.54
-VTI,Vanguard Total Stock Market ETF,Neutral,3.14,3.4,-3.42,1.26,15.47,8.94,-3.01
-SPY,SPDR S&P 500 ETF,Neutral,3.27,3.32,-3.72,2.13,15.71,8.79,-2.94
-IYT,iShares Transportation Average ETF,Neutral,3.95,0.4,1.84,-7.09,10.09,8.13,-4.87
-ACWI,iShares MSCI ACWI ETF,Slightly Overvalued,2.99,3.27,-5.0,-0.84,12.91,8.09,-4.79
-IWM,iShares Russell 2000 ETF,Slightly Overvalued,1.19,0.76,-4.54,-10.0,9.32,7.5,-8.19
-VEA,Vanguard FTSE Developed Markets ETF,Slightly Overvalued,1.0,1.46,-7.45,-5.54,7.24,7.32,-8.59
-EFA,iShares MSCI EAFE ETF,Slightly Overvalued,3.37,2.39,-4.09,-1.26,8.65,6.81,-5.78
-EWA,iShares MSCI Australia ETF,Neutral,4.53,1.56,-2.51,-0.91,3.44,5.62,-7.67
-XLU,Utilities Select Sector SPDR,Neutral,3.11,1.49,11.49,-3.96,-1.49,5.51,5.07
-GAL,SPDR SSGA Global Allocation ETF,Slightly Overvalued,1.19,1.49,-3.66,-2.0,6.02,4.58,-4.55
-EWH,iShares MSCI Hong Kong ETF,Slightly Overvalued,3.75,-0.54,-0.13,5.41,0.09,4.05,-2.97
-EZU,iShares MSCI Eurozone ETF,Slightly Overvalued,3.84,2.17,-5.58,-4.23,8.28,3.03,-7.92
-XLF,Financial Select Sector SPDR,Neutral,3.81,0.37,2.7,5.5,15.63,2.85,-2.07
-DBA,Invesco DB Agriculture Fund,Neutral,-1.0,-1.86,-9.64,-3.77,-4.87,1.22,-12.04
-HYG,iShares iBoxx $ High Yield Corporate Bond ETF,Neutral,0.7,1.0,0.1,-0.9,1.78,0.78,-1.81
-EWZ,iShares MSCI Brazil Capped ETF,Slightly Overvalued,2.43,6.96,-14.89,-9.61,-14.03,0.3,-13.02
-TIP,iShares TIPS Bond ETF,Neutral,-0.41,-0.56,0.46,-2.62,-1.04,-1.11,-1.68
-EMB,iShares J.P. Morgan USD EM Bond ETF,Slightly Overvalued,0.48,0.52,-0.51,-3.76,0.75,-1.36,-2.8
-FXA,CurrencyShares Australian Dollar Trust,Slightly Overvalued,1.03,-1.7,-6.86,-4.74,-4.24,-1.43,-8.53
-XLY,Consumer Discretionary Select SPDR,Neutral,3.4,1.33,7.89,4.53,10.07,-1.75,2.54
-VWO,Vanguard FTSE Emerging Markets ETF,Slightly Overvalued,-2.54,-0.64,-12.68,-10.16,-0.3,-1.88,-13.04
-LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,Neutral,0.05,0.14,1.53,-3.14,-0.52,-1.94,-0.92
-FXB,CurrencyShares British Pound Sterling Trust,Neutral,0.14,-2.22,-2.93,-1.97,-2.35,-3.15,-4.86
-IFGL,iShares International Developed Real Estate ETF,Neutral,3.38,3.8,2.42,-3.12,-0.19,-3.78,-2.42
-FXY,CurrencyShares Japanese Yen Trust,Neutral,-0.19,-1.67,-2.93,-0.21,-1.46,-3.81,-1.39
-FXC,CurrencyShares Canadian Dollar Trust,Neutral,0.59,-0.49,-1.37,-1.13,-3.3,-4.45,-3.51
-VNQI,Vanguard Global ex-U.S. Real Estate ETF,Neutral,2.98,3.52,1.79,-2.96,0.14,-4.49,-1.94
-TLT,iShares 20+ Year Treasury Bond ETF,Neutral,-0.73,-1.44,2.09,-6.23,-3.76,-4.61,-1.49
-INDA,iShares MSCI India ETF,Slightly Undervalued,-2.02,-1.52,8.52,4.8,11.44,-4.64,4.51
-DBB,Invesco DB Base Metals Fund,Neutral,-4.57,-4.18,-18.7,-13.14,-7.58,-5.68,-17.69
-NZDUSD,NZD/USD spot rate,Neutral,0.96,-1.58,-4.67,-4.87,-5.06,-6.62,-8.8
-XHB,SPDR S&P Homebuilders ETF,Slightly Undervalued,-0.01,-5.2,-2.35,-16.51,-1.4,-6.92,-6.09
-FXE,CurrencyShares Euro Trust,Neutral,-0.13,-2.27,-5.72,-5.45,-6.36,-8.32,-7.49
-FXF,CurrencyShares Swiss Franc Trust,Slightly Undervalued,0.55,-3.15,-4.05,-6.35,-8.11,-9.09,-6.43
-EZA,iShares MSCI South Africa ETF,Slightly Overvalued,3.44,5.07,-7.75,-2.67,-2.04,-9.87,-13.01
-GDX,VanEck Gold Miners ETF,Slightly Overvalued,1.66,10.05,-15.43,2.0,-4.67,-12.99,-20.27
-FXI,iShares China Large-Cap ETF,Neutral,4.4,3.0,-4.67,2.48,-6.63,-15.35,-8.47
-GLD,SPDR Gold Trust,Slightly Overvalued,-1.99,2.15,-15.5,-11.02,-17.02,-19.63,-18.6
-UNG,United States Natural Gas Fund,Neutral,-1.46,-1.84,-8.98,-14.66,-14.44,-21.47,-3.89
-URA,Global X Uranium ETF,Neutral,2.06,11.27,-24.93,-29.55,-34.24,-30.89,-32.52
-SLV,iShares Silver Trust,Slightly Overvalued,-2.52,3.96,-34.12,-28.12,-36.98,-40.93,-36.3
+USO,United States Oil Fund,Slightly Overvalued,-0.82,-3.14,-9.67,26.54,9.1,93.02,1.35
+XLE,Energy Select Sector SPDR,Neutral,4.44,2.98,0.99,17.75,1.57,44.15,-1.36
+IBB,iShares Nasdaq Biotechnology ETF,Overvalued,-0.02,1.18,4.8,16.36,37.69,27.58,5.64
+DBC,Invesco DB Commodity Index Tracking Fund,Neutral,-3.77,-4.1,-13.6,5.69,-3.54,24.04,-10.32
+XLV,Health Care Select Sector SPDR,Neutral,2.27,-0.87,6.32,13.71,28.15,18.32,7.18
+XLP,Consumer Staples Select Sector SPDR,Neutral,1.18,-2.28,9.62,7.6,11.78,17.68,6.83
+AMLP,Alerian MLP ETF,Neutral,2.89,4.99,-1.04,3.22,1.74,17.65,-5.77
+DJP,iPath Bloomberg Commodity Index Total Return ETN,Slightly Overvalued,-1.57,-2.32,-12.95,4.02,-5.64,17.6,-12.29
+XLRE,Real Estate Select Sector SPDR,Neutral,2.98,4.01,10.33,2.41,15.99,15.53,4.29
+XLK,Technology Select Sector SPDR,Slightly Overvalued,-0.4,7.58,-13.85,-9.5,29.3,14.97,-10.03
+VNQ,Vanguard Real Estate ETF,Neutral,3.06,3.39,9.17,1.64,15.67,14.59,3.44
+RWO,SPDR Dow Jones Global Real Estate ETF,Neutral,2.75,2.67,6.22,0.2,13.47,12.88,2.0
+SLX,VanEck Steel ETF,Neutral,3.43,5.61,-8.25,-3.73,8.31,11.73,-11.59
+EWJ,iShares MSCI Japan ETF,Slightly Overvalued,0.98,3.0,-7.19,-3.59,10.96,11.54,-6.28
+XLB,Materials Select Sector SPDR,Neutral,2.7,-1.81,1.64,-0.29,3.66,11.1,-4.13
+QQQ,Invesco QQQ Trust,Neutral,0.29,7.24,-7.69,-6.01,21.1,9.33,-5.05
+XLI,Industrial Select Sector SPDR,Neutral,2.55,4.46,0.85,-6.61,7.47,8.94,-2.54
+VTI,Vanguard Total Stock Market ETF,Neutral,1.48,3.38,-2.85,-0.29,17.25,8.35,-3.2
+SPY,SPDR S&P 500 ETF,Neutral,1.54,3.39,-3.22,0.25,17.45,8.17,-3.16
+IYT,iShares Transportation Average ETF,Neutral,3.13,-0.91,2.47,-7.33,12.22,8.04,-4.62
+ACWI,iShares MSCI ACWI ETF,Slightly Overvalued,1.52,2.92,-4.61,-2.25,13.94,7.42,-5.21
+IWM,iShares Russell 2000 ETF,Slightly Overvalued,0.15,-0.21,-4.19,-10.03,10.91,6.89,-8.48
+VEA,Vanguard FTSE Developed Markets ETF,Slightly Overvalued,2.3,0.75,-7.22,-6.48,7.45,6.55,-9.05
+EFA,iShares MSCI EAFE ETF,Slightly Overvalued,2.61,1.66,-4.01,-2.53,9.2,6.24,-6.16
+EWA,iShares MSCI Australia ETF,Neutral,3.82,1.12,-2.89,-1.55,3.14,5.51,-7.81
+XLU,Utilities Select Sector SPDR,Neutral,2.37,0.87,12.07,-3.71,-2.18,4.9,4.93
+GAL,SPDR SSGA Global Allocation ETF,Slightly Overvalued,0.67,1.03,-3.1,-2.64,6.46,4.16,-4.72
+EWH,iShares MSCI Hong Kong ETF,Slightly Overvalued,3.08,0.05,-1.12,5.17,0.62,3.25,-3.27
+EZU,iShares MSCI Eurozone ETF,Slightly Overvalued,3.02,1.97,-5.84,-5.95,9.0,2.29,-8.44
+XLF,Financial Select Sector SPDR,Neutral,2.35,-0.55,3.71,4.98,18.37,2.07,-2.28
+HYG,iShares iBoxx $ High Yield Corporate Bond ETF,Neutral,0.33,0.77,0.41,-1.23,1.93,0.48,-1.91
+EWZ,iShares MSCI Brazil Capped ETF,Slightly Overvalued,1.48,3.22,-14.03,-9.9,-14.2,-0.05,-13.6
+DBA,Invesco DB Agriculture Fund,Neutral,-2.82,-3.19,-9.73,-3.81,-6.15,-0.58,-13.03
+TIP,iShares TIPS Bond ETF,Neutral,-0.04,-0.86,0.96,-2.73,-0.9,-1.25,-1.62
+FXA,CurrencyShares Australian Dollar Trust,Slightly Overvalued,0.77,-1.64,-6.83,-4.76,-4.28,-1.67,-8.63
+EMB,iShares J.P. Morgan USD EM Bond ETF,Slightly Overvalued,0.19,0.07,0.33,-4.12,1.22,-1.73,-2.88
+VWO,Vanguard FTSE Emerging Markets ETF,Slightly Overvalued,-0.65,-0.91,-12.38,-11.46,-0.05,-2.27,-13.42
+LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,Neutral,-0.27,-0.45,2.15,-3.43,-0.4,-2.43,-1.04
+XLY,Consumer Discretionary Select SPDR,Neutral,0.95,1.1,8.98,1.64,12.87,-2.5,2.11
+FXB,CurrencyShares British Pound Sterling Trust,Neutral,0.08,-2.46,-3.13,-2.68,-2.27,-3.39,-5.1
+IFGL,iShares International Developed Real Estate ETF,Neutral,2.93,2.17,3.0,-3.03,1.41,-3.85,-2.33
+INDA,iShares MSCI India ETF,Slightly Undervalued,-2.23,-2.74,9.87,5.21,12.92,-4.2,4.1
+FXC,CurrencyShares Canadian Dollar Trust,Neutral,0.44,-0.96,-1.17,-1.06,-3.22,-4.64,-3.57
+TLT,iShares 20+ Year Treasury Bond ETF,Neutral,-0.83,-2.34,3.0,-6.33,-3.23,-5.19,-1.49
+VNQI,Vanguard Global ex-U.S. Real Estate ETF,Neutral,2.14,1.66,1.66,-3.49,0.88,-5.23,-2.46
+DBB,Invesco DB Base Metals Fund,Neutral,-4.89,-4.85,-17.61,-12.39,-8.25,-6.16,-17.96
+NZDUSD,NZD/USD spot rate,Neutral,0.33,-1.74,-4.7,-5.57,-5.93,-6.9,-9.19
+XHB,SPDR S&P Homebuilders ETF,Slightly Undervalued,-0.01,-7.47,-1.41,-16.4,0.1,-7.61,-6.18
+FXE,CurrencyShares Euro Trust,Neutral,0.05,-2.76,-5.87,-6.14,-6.73,-8.59,-7.85
+FXF,CurrencyShares Swiss Franc Trust,Slightly Undervalued,0.46,-4.07,-3.98,-6.93,-8.11,-9.39,-6.79
+EZA,iShares MSCI South Africa ETF,Slightly Overvalued,1.92,2.64,-6.02,-4.46,-3.6,-11.44,-14.06
+GDX,VanEck Gold Miners ETF,Slightly Overvalued,0.52,4.85,-11.85,2.37,-9.7,-13.63,-21.36
+FXI,iShares China Large-Cap ETF,Neutral,2.68,2.29,-6.3,0.96,-7.44,-16.33,-9.48
+GLD,SPDR Gold Trust,Slightly Overvalued,-1.49,0.48,-12.94,-10.73,-20.66,-20.13,-19.44
+UNG,United States Natural Gas Fund,Neutral,-11.8,-12.91,-16.87,-21.52,-26.95,-27.6,-14.9
+URA,Global X Uranium ETF,Neutral,0.43,9.78,-24.2,-30.75,-34.76,-31.55,-33.16
+SLV,iShares Silver Trust,Slightly Overvalued,-2.05,1.67,-31.36,-28.4,-40.54,-42.16,-37.27
