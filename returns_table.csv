@@ -25,12 +25,12 @@ VEA,Vanguard FTSE Developed Markets ETF,Slightly Overvalued,2.3,0.75,-7.22,-6.48
 EFA,iShares MSCI EAFE ETF,Slightly Overvalued,2.61,1.66,-4.01,-2.53,9.2,6.24,-6.16
 EWA,iShares MSCI Australia ETF,Neutral,3.82,1.12,-2.89,-1.55,3.14,5.51,-7.81
 XLU,Utilities Select Sector SPDR,Neutral,2.37,0.87,12.07,-3.71,-2.18,4.9,4.93
-GAL,SPDR SSGA Global Allocation ETF,Slightly Overvalued,0.67,1.03,-3.1,-2.64,6.46,4.16,-4.72
 EWH,iShares MSCI Hong Kong ETF,Slightly Overvalued,3.08,0.05,-1.12,5.17,0.62,3.25,-3.27
 EZU,iShares MSCI Eurozone ETF,Slightly Overvalued,3.02,1.97,-5.84,-5.95,9.0,2.29,-8.44
 XLF,Financial Select Sector SPDR,Neutral,2.35,-0.55,3.71,4.98,18.37,2.07,-2.28
 HYG,iShares iBoxx $ High Yield Corporate Bond ETF,Neutral,0.33,0.77,0.41,-1.23,1.93,0.48,-1.91
 EWZ,iShares MSCI Brazil Capped ETF,Slightly Overvalued,1.48,3.22,-14.03,-9.9,-14.2,-0.05,-13.6
+GAL,SPDR SSGA Global Allocation ETF,Slightly Overvalued,-3.78,-3.86,-6.91,-6.93,2.14,-0.17,-8.61
 DBA,Invesco DB Agriculture Fund,Neutral,-2.82,-3.19,-9.73,-3.81,-6.15,-0.58,-13.03
 TIP,iShares TIPS Bond ETF,Neutral,-0.04,-0.86,0.96,-2.73,-0.9,-1.25,-1.62
 FXA,CurrencyShares Australian Dollar Trust,Slightly Overvalued,0.77,-1.64,-6.83,-4.76,-4.28,-1.67,-8.63
@@ -41,11 +41,11 @@ XLY,Consumer Discretionary Select SPDR,Neutral,0.95,1.1,8.98,1.64,12.87,-2.5,2.1
 FXB,CurrencyShares British Pound Sterling Trust,Neutral,0.08,-2.46,-3.13,-2.68,-2.27,-3.39,-5.1
 IFGL,iShares International Developed Real Estate ETF,Neutral,2.93,2.17,3.0,-3.03,1.41,-3.85,-2.33
 INDA,iShares MSCI India ETF,Slightly Undervalued,-2.23,-2.74,9.87,5.21,12.92,-4.2,4.1
+FXY,CurrencyShares Japanese Yen Trust,Neutral,-0.55,-2.19,-3.32,-0.65,-1.87,-4.56,-1.92
 FXC,CurrencyShares Canadian Dollar Trust,Neutral,0.44,-0.96,-1.17,-1.06,-3.22,-4.64,-3.57
-TLT,iShares 20+ Year Treasury Bond ETF,Neutral,-0.83,-2.34,3.0,-6.33,-3.23,-5.19,-1.49
 VNQI,Vanguard Global ex-U.S. Real Estate ETF,Neutral,2.14,1.66,1.66,-3.49,0.88,-5.23,-2.46
 DBB,Invesco DB Base Metals Fund,Neutral,-4.89,-4.85,-17.61,-12.39,-8.25,-6.16,-17.96
-NZDUSD,NZD/USD spot rate,Neutral,0.33,-1.74,-4.7,-5.57,-5.93,-6.9,-9.19
+NZDUSD,NZD/USD spot rate,Neutral,0.09,-1.55,-4.57,-5.76,-7.43,-6.49,-9.16
 XHB,SPDR S&P Homebuilders ETF,Slightly Undervalued,-0.01,-7.47,-1.41,-16.4,0.1,-7.61,-6.18
 FXE,CurrencyShares Euro Trust,Neutral,0.05,-2.76,-5.87,-6.14,-6.73,-8.59,-7.85
 FXF,CurrencyShares Swiss Franc Trust,Slightly Undervalued,0.46,-4.07,-3.98,-6.93,-8.11,-9.39,-6.79
